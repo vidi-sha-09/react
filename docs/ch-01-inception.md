@@ -88,7 +88,9 @@ get react in our project
 - root place we will render everything inside it
 
 
-### what is crossorigin? ----
+### what is crossorigin? ---- The crossorigin attribute in an HTML script tag tells the browser how to handle a script fetched from a third-party domain.
+
+> CORS: It stands for cross-origin resource sharing. It is a mechanism by which one webpage requests to another domain for fetching out the resource like audio, video, script, etc. from the third party server without leaking their credentials information. 
 
 ### use react and build basic html program.
 

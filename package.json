@@ -1,0 +1,34 @@
+{
+  "name": "react",
+  "version": "1.0.0",
+  "description": "this is a react project",
+  "homepage": "https://github.com/vidi-sha-09/react#readme",
+  "bugs": {
+    "url": "https://github.com/vidi-sha-09/react/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vidi-sha-09/react.git"
+  },
+  "license": "ISC",
+  "author": "Vidisha Pandey",
+  "type": "module",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "jest",
+    "start": "parcel index.html",
+    "build": "parcel build index.html"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  },
+  "browserslist": [
+    "last 5 versions"
+  ]
+}
